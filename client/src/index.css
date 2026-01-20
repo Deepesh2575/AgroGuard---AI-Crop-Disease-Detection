@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-gray-800 bg-white;
+  }
+}
+
+@layer utilities {
+
+  /* The distinctive curved shape from the reference */
+  .clip-hero-curve {
+    clip-path: ellipse(85% 100% at 20% 50%);
+  }
+
+  @media (max-width: 768px) {
+    .clip-hero-curve {
+      clip-path: ellipse(150% 60% at 50% 20%);
+    }
+  }
+
+  /* Holographic Ring Animation */
+  .spin-slow {
+    animation: spin 10s linear infinite;
+  }
+
+  @keyframes spin {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
